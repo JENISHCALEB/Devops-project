@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: api-gateway
-        image: smart-resource-api-gateway:latest
+        image: jenishcaleb/smart-resource-api-gateway:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 5000
@@ -81,7 +81,7 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: smart-resource-frontend:latest
+        image: jenishcaleb/smart-resource-frontend:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 3000

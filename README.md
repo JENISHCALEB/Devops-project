@@ -178,7 +178,7 @@ All services expose `/health` endpoint:
 
 1. Set environment variables in `.env` files
 2. Build Docker images: `docker build -t service-name:latest ./services/service-name`
-3. Push to registry: `docker push registry/service-name:latest`
+3. Push to registry: `docker push jenishcaleb/service-name:latest`
 4. Deploy with Kubernetes or docker-compose
 5. Configure Terraform for infrastructure
 6. Use Ansible for server provisioning

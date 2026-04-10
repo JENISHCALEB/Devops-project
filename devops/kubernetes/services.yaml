@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: user-service
-        image: smart-resource-user-service:latest
+        image: jenishcaleb/smart-resource-user-service:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 5001
@@ -94,7 +94,7 @@ spec:
     spec:
       containers:
       - name: resource-service
-        image: smart-resource-resource-service:latest
+        image: jenishcaleb/smart-resource-resource-service:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 5002
@@ -173,7 +173,7 @@ spec:
     spec:
       containers:
       - name: booking-service
-        image: smart-resource-booking-service:latest
+        image: jenishcaleb/smart-resource-booking-service:latest
         imagePullPolicy: Always
         ports:
         - containerPort: 5003
